@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1796496390588",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2b$10$u/T5RtoC6uscK595iOvZSeE6QGAZ9wLBw9CaO9nMnJE0QuvIUGh8a"
+  },
+  {
+    "id": "1796496959705",
+    "name": "Test User",
+    "email": "test@example1.com",
+    "password": "$2b$10$hSn.bZ/1K1moBJWyys1GGOGupCJcMuChXKD8TJd6vAoq7cGV5YSTK"
+  },
+  {
+    "id": "1796497104914",
+    "name": "Test User",
+    "email": "test@example55.com",
+    "password": "$2b$10$C3wgZ//QaNEhxaCDJJVBau6kpzuBFPwsokNGBD3xXzVCiEA8GczAu"
+  },
+  {
+    "id": "1796500827797",
+    "name": "test",
+    "email": "test@test.com",
+    "password": "$2b$10$JR1AsxskvYV5ESCHDa7Rl.BoXfnDLs8RQ7moawFPfzxZNYwjKye6O"
+  }
+]
